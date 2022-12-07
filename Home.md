@@ -11,7 +11,7 @@ Once implementing the new VGA modules was finished, the next step was saving the
 ## **Process**
 This section aims to provide an understanding of the design and how to use the program. Once the user sets the reset switch to high, the board will display the selected memory slot, default to canvas 1. When the user changes the rightmost memory switch to high, the board will display canvas 2. When the user changes the rightmost memory switch to low and the leftmost memory switch to high, the board will display canvas 3. Once the desired canvas is selected, the user may begin to draw by using the four buttons provided on the board, which are set (in left to right order) to left, down, up, and right. If the user desires to change canvases, they may do so at any time by changing the memory switches. When changing to a different canvas, the current pixel the user is at will be the current pixel in the other canvases. The pin assignments for the project are displayed in the image below.
 
-![The Pin Assignments for the project](https://imgur.com/gallery/w3YzUyh)
+![The Pin Assignments for the project](https://github.com/eicherbe/Eicherbe-EtchASketch-ECE287/blob/main/de2-115%20setup.jpg)
  
 ## **Conclusion**
 In conclusion, the project was successful. The Altera DE2-115 Board was able to store each bit on the screen into memory to save the user’s drawing. The DE2-115 was also able to save three separate canvases to memory, allowing the user to switch between the canvases as desired. The write enable switch allows for users to create images that are not connected with solid lines, allowing for more artistic freedom within the program.
