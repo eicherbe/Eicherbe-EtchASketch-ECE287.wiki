@@ -1,6 +1,7 @@
 # Report: Etch-A-Sketch
-Benjamin Eicher
-ECE287 Final Project
+
+### Benjamin Eicher
+### Final Project - ECE287
 
 ## **Description**
 The goal of the project was to create an Etch-A-Sketch drawing software on an Altera DE2-115 Board. A user can switch between three different canvases, accessing the different canvases by using switches on the board. When the write enable switch is turned to high, the user can draw on the canvas using the four buttons on the board.
